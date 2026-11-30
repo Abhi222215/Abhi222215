@@ -1,3 +1,4 @@
+![Abhishek Samudhitha - GitHub Banner](./github-banner.png)
 # Hi, I'm Abhishek Samudhitha! 👋
 
 ### Aspiring Data Scientist | Data Analyst | Actuarial Enthusiast
