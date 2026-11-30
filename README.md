@@ -32,8 +32,8 @@ I'm passionate about using mathematics, statistics, and technology to solve real
 
 ### 📫 Connect With Me
 - GitHub: https://github.com/Abhi222215
-- LinkedIn: Add your LinkedIn URL
-- Email: Your professional email
+- LinkedIn: https://www.linkedin.com/in/abhisheksamudhitha/
+- Email: abhishek.samudhitha12@gmail.com
 
 ---
 *Learning, Building, and Growing through Technology and Data.*
